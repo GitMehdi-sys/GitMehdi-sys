@@ -93,7 +93,7 @@
   <img src="https://img.shields.io/badge/GitHub-0A101F?style=flat-square&logo=github&logoColor=A78BFA&labelColor=0A101F" alt="GitHub" />
 </a>
 &nbsp;
-<a href="https://elmehdielmouate.netlify.app/">
+<a href="https://elmehdi-elmouate.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-0A101F?style=flat-square&logo=googlechrome&logoColor=22D3EE&labelColor=0A101F" alt="Portfolio" />
 </a>
 
